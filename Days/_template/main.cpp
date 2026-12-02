@@ -8,7 +8,7 @@
 std::vector<std::string> read_lines(const std::string& path) {
     std::ifstream file(path);
     if (!file) {
-        std::cerr << "Impossibile aprire " << path << '\n';
+        std::cerr << "Cannot read file in " << path << '\n';
         std::exit(1);
     }
 
@@ -43,7 +43,7 @@ int main(int argc, char* argv[]) {
     std::string path = (argc > 1) ? argv[1] : "example.txt";
     std::vector<std::string> lines = read_lines(path);
 
-    std::cout << "Input: " << path << " (" << lines.size() << " righe)\n";
+    std::cout << "Input: " << path << " (" << lines.size() << " rows)\n";
     std::cout << "Part 1: " << part1(lines) << '\n';
     std::cout << "Part 2: " << part2(lines) << '\n';
     return 0;
