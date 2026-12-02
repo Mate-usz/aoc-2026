@@ -1,0 +1,4 @@
+.vscode
+*.exe
+
+Days/*/input.txt
